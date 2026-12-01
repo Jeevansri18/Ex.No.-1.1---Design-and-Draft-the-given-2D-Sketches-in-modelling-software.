@@ -12,22 +12,20 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
   
 ## PROCEDURE
-  1.First we should open the fusion 360,then select new to create a new project. 
-  2.We should select the view as front or top or which view we want. 
-  3.Then click create sketch to start our project. 
-  4. Central Star / Multi-lobe Profile: Inner lobes have a radius of R6. 
+  1. First we should open the fusion 360,then select new to create a new project. 
+  2. We should select the view as front or top or which view we want.
+  3. Then click create sketch to start our project. 
+  4.  Central Star / Multi-lobe Profile: Inner lobes have a radius of R6.
   5. Outer Diameter Arc: Diametral reference of Ø40 and Ø66 around the central body.
+     
 
 <img width="748" height="453" alt="image" src="https://github.com/user-attachments/assets/4a5c58aa-99c2-4dd0-9665-0eac07d8b8d7" />
 
 
-6.Center-to-Center Distance (Horizontal): 47 mm on both the left side and right side from the 
+6. Center-to-Center Distance (Horizontal): 47 mm on both the left side and right side from the 
 central vertical axis (total span = 94 mm). 
-
 7. 26 mm upward vertical distance to the upper reference.
-   
-8.24 mm downward vertical distance to the lower feature.
-
+8. 24 mm downward vertical distance to the lower feature.
 9. By using this we can align the lines and curves as what we want so we are using this here.
 
 <img width="748" height="600" alt="image" src="https://github.com/user-attachments/assets/f43879c4-3a38-4473-8807-476c1ec07fde" />

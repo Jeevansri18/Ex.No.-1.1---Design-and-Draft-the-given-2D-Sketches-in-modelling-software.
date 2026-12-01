@@ -14,9 +14,7 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 ## PROCEDURE
 
 1.First we should open the fusion 360,then select new to create a new project.
-
 2.We should select the view as front or top or which view we want.
-
 3.Then click create sketch to start our project.
 
 4. Central Star / Multi-lobe Profile: Inner lobes have a radius of R6.
